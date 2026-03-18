@@ -1,0 +1,10 @@
+.vscode
+python/bin
+python/include
+python/lib
+python/lib64
+python/pyvenv.cfg
+python/share
+exe
+main.o
+*.o

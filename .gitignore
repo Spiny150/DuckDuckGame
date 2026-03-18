@@ -1,0 +1,13 @@
+# Build
+*.o
+*.exe
+exe
+
+# Windows DLLs
+*.dll
+
+# Game data
+scores.data
+
+# Python venv
+Legacy/python/
